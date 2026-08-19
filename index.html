@@ -1,0 +1,1198 @@
+<!DOCTYPE html>
+<html lang="sr-Latn" class="scroll-smooth">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta property="og:title" content="LinguistIQ Language School Belgrade">
+<meta property="og:description" content="Learn English, German, and more with expert tutors in Belgrade">
+<meta property="og:image" content="https://linguistiq.your-name.dev/preview.jpg">
+<meta property="og:url" content="https://linguistiq.your-name.dev">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="sr_RS">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="LinguistIQ Language School Belgrade">
+<meta name="twitter:description" content="Learn English, German, and more with expert tutors in Belgrade">
+<title>LinguistIQ | AI-Powered Language Learning</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://api.fontshare.com/v2/css?f[]=satoshi@900,700,500,300,400&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-background text-on-background selection:bg-primary-fixed-dim">
+
+<!-- Ambient background blobs -->
+<div class="floating-accent w-[700px] h-[700px] bg-primary top-[-300px] right-[-100px]"></div>
+<div class="floating-accent w-[500px] h-[500px] bg-secondary" style="bottom:20%;left:-100px;"></div>
+<div class="parallax-blob bg-primary w-[400px] h-[400px]" id="blob-1" style="top:30%;right:-10%;"></div>
+<div class="parallax-blob bg-secondary w-[350px] h-[350px]" id="blob-2" style="bottom:10%;left:-5%;"></div>
+
+<!-- ═══════════════════ NAVIGATION ═══════════════════ -->
+<header class="sticky top-0 z-50 bg-surface/70 backdrop-blur-xl border-b border-white/20 shadow-[0_4px_40px_-15px_rgba(86,65,255,0.12)]">
+  <nav class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 max-w-7xl mx-auto">
+    <div class="text-headline-md font-headline-md font-bold text-primary flex items-center gap-2">
+      <span class="material-symbols-outlined text-3xl" style="font-variation-settings:'FILL' 1;">language</span>
+      LinguistIQ
+    </div>
+    <div class="hidden md:flex items-center gap-md">
+      <a href="#home"    class="nav-link font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors active" data-section="home">Home</a>
+      <a href="#courses" class="nav-link font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" data-section="courses">Courses</a>
+      <a href="#about"   class="nav-link font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" data-section="about">About Us</a>
+      <a href="#contact" class="nav-link font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" data-section="contact">Contact</a>
+    </div>
+    <div class="flex items-center gap-1 sm:gap-sm">
+      <button class="hidden sm:flex material-symbols-outlined p-2 hover:bg-primary/5 rounded-lg transition-all" aria-label="Change language">language</button>
+      <a href="#contact" class="bg-primary text-on-primary px-4 sm:px-6 py-2 rounded-xl font-label-md text-label-md hover:scale-105 active:scale-95 transition-all whitespace-nowrap">Join Now</a>
+      <button id="mobileMenuBtn" class="md:hidden flex items-center justify-center w-11 h-11 rounded-lg hover:bg-primary/5 transition-all" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileMenuPanel">
+        <span class="material-symbols-outlined text-3xl" id="mobileMenuIcon" aria-hidden="true">menu</span>
+      </button>
+    </div>
+  </nav>
+  <div id="mobileMenuPanel" class="md:hidden hidden flex-col px-margin-mobile pb-3 border-t border-white/30">
+    <a href="#home"    class="nav-link block w-full py-3 font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors active" data-section="home">Home</a>
+    <a href="#courses" class="nav-link block w-full py-3 font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" data-section="courses">Courses</a>
+    <a href="#about"   class="nav-link block w-full py-3 font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" data-section="about">About Us</a>
+    <a href="#contact" class="nav-link block w-full py-3 font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" data-section="contact">Contact</a>
+    <button class="sm:hidden flex items-center gap-2 w-full py-3 font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" aria-label="Change language">
+      <span class="material-symbols-outlined" aria-hidden="true">language</span> Change language
+    </button>
+  </div>
+</header>
+
+<!-- ═══════════════════ HOME ═══════════════════ -->
+<main id="home" class="relative z-10">
+<!-- Hero Section -->
+<section class="px-margin-mobile md:px-margin-desktop py-xl max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-gutter md:min-h-[819px]">
+<div class="w-full md:flex-1 space-y-md">
+<div class="inline-flex items-center gap-2 px-4 py-2 glass-surface rounded-full">
+<span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+<span class="text-label-md font-label-md text-on-surface-variant">NEXT-GEN LANGUAGE LEARNING</span>
+</div>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-xl md:text-headline-xl text-on-surface leading-tight">
+                    Master any language with <span class="text-gradient">AI-powered</span> immersion.
+                </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-lg">
+                    Experience a personalized curriculum that adapts to your learning style, powered by real-time conversational AI and native-level tutor's simulations.
+                </p>
+<div class="flex flex-col sm:flex-row gap-4 pt-4">
+<a href="#contact" class="bg-primary text-on-primary px-8 py-4 rounded-xl font-headline-md text-headline-md flex items-center justify-center gap-2 hover:shadow-xl hover:shadow-primary/20 transition-all">Get Started <span class="material-symbols-outlined">arrow_forward</span></a>
+<button id="watchDemoBtn" class="glass-surface px-8 py-4 rounded-xl font-headline-md text-headline-md text-on-surface flex items-center justify-center gap-2 hover:bg-white/40 transition-all">
+                        Watch Demo <span class="material-symbols-outlined">play_circle</span>
+</button>
+</div>
+</div>
+<div class="hidden sm:block w-full md:flex-1 relative h-[300px] md:h-[500px]">
+<div class="absolute inset-0 glass-surface rounded-[40px] overflow-hidden border-white/40">
+<!-- Dashboard Preview Mockup -->
+<div class="p-base h-full w-full bg-gradient-to-br from-primary/5 to-secondary/5 flex flex-col gap-sm overflow-hidden">
+<div class="h-12 glass-card rounded-xl w-full flex items-center px-4 gap-sm">
+<div class="w-3 h-3 rounded-full bg-red-400"></div>
+<div class="w-3 h-3 rounded-full bg-yellow-400"></div>
+<div class="w-3 h-3 rounded-full bg-green-400"></div>
+<div class="ml-auto w-32 h-4 bg-primary/10 rounded-full"></div>
+</div>
+<div class="flex gap-sm flex-1">
+<div class="w-1/4 glass-card rounded-xl p-4 space-y-4">
+<div class="w-full h-4 bg-primary/20 rounded-lg"></div>
+<div class="w-3/4 h-4 bg-outline-variant rounded-lg"></div>
+<div class="w-full h-4 bg-outline-variant rounded-lg"></div>
+</div>
+<div class="flex-1 glass-card rounded-xl p-6 relative">
+<div class="absolute top-0 right-0 p-8">
+<div class="w-24 h-24 rounded-full border-8 border-secondary/20 border-t-secondary animate-[spin_3s_linear_infinite]"></div>
+</div>
+<div class="space-y-6">
+<div class="w-1/2 h-8 bg-primary/10 rounded-xl"></div>
+<div class="grid grid-cols-2 gap-4">
+<div class="h-24 bg-white/40 rounded-xl"></div>
+<div class="h-24 bg-white/40 rounded-xl"></div>
+</div>
+<div class="h-32 bg-primary/5 rounded-xl border border-dashed border-primary/20"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Stats Section -->
+<section class="px-margin-mobile md:px-margin-desktop py-lg max-w-7xl mx-auto">
+<div class="glass-surface p-8 sm:p-10 md:p-xl rounded-[32px] grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-xl text-center">
+<div class="space-y-2">
+<div class="font-headline-xl text-headline-xl text-primary">50+</div>
+<div class="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest">Expert Teachers</div>
+</div>
+<div class="space-y-2 border-y md:border-y-0 md:border-x border-outline-variant py-8 md:py-0">
+<div class="font-headline-xl text-headline-xl text-secondary">10k+</div>
+<div class="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest">Global Students</div>
+</div>
+<div class="space-y-2">
+<div class="font-headline-xl text-headline-xl text-on-surface">98%</div>
+<div class="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest">Success Rate</div>
+</div>
+</div>
+</section>
+<!-- Featured Courses -->
+<section class="px-margin-mobile md:px-margin-desktop py-xl max-w-7xl mx-auto">
+<div class="flex flex-col sm:flex-row sm:justify-between sm:items-end gap-4 mb-xl">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Curated Courses</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">Personalized paths for every ambition.</p>
+</div>
+<a href="#courses" class="text-primary font-label-md text-label-md flex items-center gap-1 hover:gap-2 transition-all">
+                    See All Courses <span class="material-symbols-outlined">chevron_right</span>
+</a>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- English -->
+<div class="glass-card p-6 rounded-[24px] flex flex-col group">
+<div class="w-14 h-14 rounded-2xl bg-primary-container/10 flex items-center justify-center text-primary mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl">record_voice_over</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface">English</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2 mb-8">From business fluency to casual conversations.</p>
+<div class="mt-auto pt-6 flex justify-between items-center">
+<span class="font-label-sm text-label-sm bg-primary-fixed text-on-primary-fixed px-3 py-1 rounded-full">Intermediate</span>
+<button class="bg-surface-container-high hover:bg-primary hover:text-on-primary p-2 rounded-full transition-all pay-course-btn" aria-label="View English Course details" data-course="English Course" data-price="$49.00">
+<span class="material-symbols-outlined">arrow_outward</span>
+</button>
+</div>
+</div>
+<!-- Spanish -->
+<div class="glass-card p-6 rounded-[24px] flex flex-col group">
+<div class="w-14 h-14 rounded-2xl bg-secondary-container/20 flex items-center justify-center text-secondary mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl">auto_stories</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Spanish</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2 mb-8">Explore the vibrant world of Hispanic culture.</p>
+<div class="mt-auto pt-6 flex justify-between items-center">
+<span class="font-label-sm text-label-sm bg-secondary-fixed text-on-secondary-fixed px-3 py-1 rounded-full">Beginner</span>
+<button class="bg-surface-container-high hover:bg-secondary hover:text-on-secondary p-2 rounded-full transition-all pay-course-btn" aria-label="View Spanish Course details" data-course="Spanish Course" data-price="$39.00">
+<span class="material-symbols-outlined">arrow_outward</span>
+</button>
+</div>
+</div>
+<!-- German -->
+<div class="glass-card p-6 rounded-[24px] flex flex-col group">
+<div class="w-14 h-14 rounded-2xl bg-tertiary-container/10 flex items-center justify-center text-tertiary mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl">architecture</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface">German</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2 mb-8">Precision-focused learning for career growth.</p>
+<div class="mt-auto pt-6 flex justify-between items-center">
+<span class="font-label-sm text-label-sm bg-tertiary-fixed text-on-tertiary-fixed px-3 py-1 rounded-full">Professional</span>
+<button class="bg-surface-container-high hover:bg-tertiary hover:text-on-tertiary p-2 rounded-full transition-all pay-course-btn" aria-label="View German Course details" data-course="German Course" data-price="$55.00">
+<span class="material-symbols-outlined">arrow_outward</span>
+</button>
+</div>
+</div>
+<!-- French -->
+<div class="glass-card p-6 rounded-[24px] flex flex-col group">
+<div class="w-14 h-14 rounded-2xl bg-primary-container/10 flex items-center justify-center text-primary mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl">brush</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface">French</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2 mb-8">Master the language of art, food, and love.</p>
+<div class="mt-auto pt-6 flex justify-between items-center">
+<span class="font-label-sm text-label-sm bg-primary-fixed text-on-primary-fixed px-3 py-1 rounded-full">Advanced</span>
+<button class="bg-surface-container-high hover:bg-primary hover:text-on-primary p-2 rounded-full transition-all pay-course-btn" aria-label="View French Course details" data-course="French Course" data-price="$45.00">
+<span class="material-symbols-outlined">arrow_outward</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="px-margin-mobile md:px-margin-desktop py-xl bg-surface-container-low/30 relative">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-xl">
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Success Stories</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2">Join thousands of students who transformed their lives.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Testimonial 1 -->
+<div class="glass-surface p-8 rounded-[32px] space-y-6 relative overflow-hidden">
+<div class="absolute top-0 right-0 p-4 opacity-10">
+<span class="material-symbols-outlined text-6xl">format_quote</span>
+</div>
+<p class="font-body-lg text-body-lg text-on-surface italic relative z-10">
+                            "The AI conversations felt so real. I overcame my fear of speaking in just three weeks. Absolutely revolutionary for language learners."
+                        </p>
+<div class="flex items-center gap-4">
+<img alt="Student" class="w-12 h-12 rounded-full object-cover" data-alt="Close-up portrait of a young professional woman smiling warmly against a soft-focus office background. The lighting is natural and bright, matching a modern light-mode interface. Her expression conveys confidence and success, consistent with a high-end educational platform's student testimonial section." src="assets/images/student.webp" width="512" height="512" loading="lazy"/>
+<div>
+<div class="font-headline-md text-body-md font-bold text-on-surface">Elena Rodriguez</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">Spanish to German student</div>
+</div>
+</div>
+</div>
+<!-- Testimonial 2 -->
+<div class="glass-surface p-8 rounded-[32px] space-y-6 relative overflow-hidden">
+<div class="absolute top-0 right-0 p-4 opacity-10">
+<span class="material-symbols-outlined text-6xl">format_quote</span>
+</div>
+<p class="font-body-lg text-body-lg text-on-surface italic relative z-10">
+                            "The gamified approach and the glassmorphic interface make studying addictive. I look forward to my German lessons every single day."
+                        </p>
+<div class="flex items-center gap-4">
+<img alt="Student" class="w-12 h-12 rounded-full object-cover" data-alt="Headshot of a creative young man with a friendly, intelligent expression. He is photographed in a well-lit studio environment with a clean, minimalist aesthetic. The image captures a sense of modern intellectual curiosity, perfectly suited for an innovative AI-powered language school's marketing materials." src="assets/images/student-2.webp" width="512" height="512" loading="lazy"/>
+<div>
+<div class="font-headline-md text-body-md font-bold text-on-surface">Markus Chen</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">English to French student</div>
+</div>
+</div>
+</div>
+<!-- Testimonial 3 -->
+<div class="glass-surface p-8 rounded-[32px] space-y-6 relative overflow-hidden">
+<div class="absolute top-0 right-0 p-4 opacity-10">
+<span class="material-symbols-outlined text-6xl">format_quote</span>
+</div>
+<p class="font-body-lg text-body-lg text-on-surface italic relative z-10">
+                            "LinguistIQ is more than a school; it's a global community. The teachers are world-class and the AI feedback is incredibly precise."
+                        </p>
+<div class="flex items-center gap-4">
+<img alt="Student" class="w-12 h-12 rounded-full object-cover" data-alt="Portrait of a sophisticated woman in business attire, looking directly at the camera with a poised and successful smile. The background is a blurred, high-end metropolitan setting. The lighting is crisp and professional, aligning with a premium language education brand's visual identity and tone." src="assets/images/student-3.webp" width="512" height="512" loading="lazy"/>
+<div>
+<div class="font-headline-md text-body-md font-bold text-on-surface">Sarah Jenkins</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">Advanced Business English</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="px-margin-mobile md:px-margin-desktop py-xl max-w-7xl mx-auto">
+<div class="gradient-bg p-8 sm:p-12 md:p-xl rounded-[40px] text-center text-on-primary space-y-md relative overflow-hidden">
+<!-- Abstract patterns -->
+<div class="absolute inset-0 opacity-10 pointer-events-none">
+<div class="absolute top-0 left-0 w-64 h-64 border-8 border-white rounded-full -translate-x-1/2 -translate-y-1/2"></div>
+<div class="absolute bottom-0 right-0 w-96 h-96 border-[12px] border-white rounded-full translate-x-1/3 translate-y-1/3"></div>
+</div>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-xl md:text-headline-xl max-w-2xl mx-auto relative z-10">Ready to speak the language of the future?</h2>
+<p class="font-body-lg text-body-lg max-w-xl mx-auto opacity-90 relative z-10">Join LinguistIQ today and start your journey with a 7-day free trial. No credit card required.</p>
+<div class="pt-6 relative z-10">
+<a href="#contact" class="inline-block bg-surface-container-lowest text-primary px-10 py-4 rounded-2xl font-headline-md text-headline-md hover:shadow-2xl transition-all">Start Your Journey Now</a>
+</div>
+</div>
+</section>
+</section>
+
+<!-- ═══════════════════ ABOUT ═══════════════════ -->
+<section id="about" class="relative z-10 section-divider pt-xl">
+  <div class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop pt-lg pb-sm">
+    <div class="inline-flex items-center gap-2 px-4 py-2 glass-surface rounded-full mb-md">
+      <span class="w-2 h-2 rounded-full bg-tertiary animate-pulse"></span>
+      <span class="text-label-md font-label-md text-on-surface-variant">ABOUT US</span>
+    </div>
+  </div>
+<!-- Hero Section -->
+<section class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop pt-xl pb-lg">
+<div class="text-center space-y-md max-w-3xl mx-auto">
+<span class="inline-block px-4 py-1.5 rounded-full bg-primary-fixed text-on-primary-fixed text-label-md font-label-md">Global Fluency</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-xl md:text-headline-xl text-primary-container leading-tight">Bridging Cultures Through Technology</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">LinguistIQ is more than a school; it's a movement to unify the world through the power of language and artificial intelligence.</p>
+</div>
+</section>
+<!-- Our Mission -->
+<section class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop py-lg grid grid-cols-1 md:grid-cols-2 gap-xl items-center">
+<div class="glass-card rounded-[32px] p-md overflow-hidden relative group">
+<div class="aspect-square rounded-[24px] overflow-hidden">
+<img alt="Diverse group of students collaborating in a language learning lab" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A diverse group of university students from different global backgrounds collaborating in a bright, futuristic language learning laboratory. The scene is illuminated by soft natural sunlight streaming through large windows, creating a high-energy and inclusive atmosphere. The overall style is clean and professional with a color palette emphasizing Royal Blue and soft Sky Blue accents." src="assets/images/diverse-students-collaborating.webp" width="512" height="512" loading="lazy"/>
+</div>
+</div>
+<div class="space-y-md">
+<h2 class="font-headline-lg text-headline-lg text-primary">Our Mission</h2>
+<h3 class="font-headline-md text-headline-md text-on-surface">Empowering global communication for the modern era.</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">We believe that language barriers are the last hurdle to true global innovation. Our mission is to provide accessible, high-fidelity language education that combines the warmth of human connection with the precision of AI architecture.</p>
+<div class="flex flex-col gap-sm pt-sm">
+<div class="flex items-center gap-md p-md glass-card rounded-xl hover:shadow-lg transition-all duration-300 cursor-default">
+<div class="w-12 h-12 rounded-full bg-secondary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-on-secondary-fixed">public</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface">150+ Countries Connected</p>
+<p class="text-sm text-on-surface-variant">Bringing diverse learners into one virtual classroom.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Method Section (Bento Grid) -->
+<section class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop py-lg">
+<div class="text-center mb-xl">
+<h2 class="font-headline-lg text-headline-lg text-primary">The LinguistIQ Method</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-sm">A hybrid approach to mastery.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-md">
+<!-- AI Integration -->
+<div class="glass-card md:col-span-2 rounded-[32px] p-6 sm:p-8 md:p-lg flex flex-col md:flex-row gap-8 md:gap-lg items-center relative overflow-hidden">
+<div class="absolute top-0 right-0 p-lg opacity-10">
+<span class="material-symbols-outlined text-[120px]">smart_toy</span>
+</div>
+<div class="flex-1 space-y-md relative z-10">
+<h4 class="font-headline-md text-headline-md text-primary">AI-Driven Personalization</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Our proprietary LinguistIQ engine analyzes your speech patterns in real-time, tailoring every lesson to your unique cognitive footprint.</p>
+<ul class="space-y-xs">
+<li class="flex items-center gap-sm text-label-md"><span class="material-symbols-outlined text-primary text-[18px]">check_circle</span> Real-time accent adjustment</li>
+<li class="flex items-center gap-sm text-label-md"><span class="material-symbols-outlined text-primary text-[18px]">check_circle</span> Dynamic difficulty scaling</li>
+</ul>
+</div>
+<div class="w-full md:w-1/3 aspect-video md:aspect-square bg-primary-container/10 rounded-2xl flex items-center justify-center p-md">
+
+</div>
+</div>
+<!-- Native Teachers -->
+<div class="glass-card rounded-[32px] p-6 sm:p-8 md:p-lg space-y-md flex flex-col justify-between hover:border-primary/50 transition-colors cursor-pointer group">
+<div>
+<span class="material-symbols-outlined text-secondary text-[40px]">interpreter_mode</span>
+<h4 class="font-headline-md text-headline-md text-on-surface mt-sm">Native Expertise</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Connect with certified native speakers who bring cultural context and slang to life.</p>
+</div>
+<div class="pt-md">
+<div class="flex -space-x-3">
+<img alt="Female language teacher" class="w-10 h-10 rounded-full border-2 border-surface" data-alt="Portrait of a professional female language teacher smiling warmly." src="assets/images/female-language-teacher.webp" width="512" height="512" loading="lazy"/>
+<img alt="Male linguistics professor" class="w-10 h-10 rounded-full border-2 border-surface" data-alt="Portrait of an experienced male linguistics professor." src="assets/images/male-linguistics-professor.webp" width="512" height="512" loading="lazy"/>
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center border-2 border-surface font-label-sm text-on-primary-fixed">+4k</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Teacher Spotlight -->
+<section class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop py-lg bg-surface-container-low/50 rounded-[48px] my-lg">
+<div class="flex flex-col md:flex-row justify-between items-end mb-xl gap-md">
+<div class="max-w-2xl">
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Meet Your Mentors</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-sm">The heartbeat of LinguistIQ is our global network of educators.</p>
+</div>
+<button class="flex items-center gap-sm text-primary font-label-md group">
+                    View all teachers
+                    <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-md">
+<!-- Teacher 1 -->
+<div class="glass-card rounded-[24px] p-sm pb-md hover:translate-y-[-8px] transition-all duration-300 group">
+<div class="aspect-[4/5] rounded-[20px] overflow-hidden mb-md relative">
+<img alt="French language instructor" class="w-full h-full object-cover" data-alt="Professional portrait of a French language instructor with a friendly and sophisticated expression, wearing a stylish scarf and glasses. The background is a soft-focus library setting with warm, ambient lighting that suggests an intellectual environment. The image uses a clean, high-key photography style with a vibrant color palette." src="assets/images/french-language-instructor.webp" width="512" height="512" loading="lazy"/>
+<div class="absolute bottom-2 left-2 bg-white/80 backdrop-blur-md px-3 py-1 rounded-full flex items-center gap-1.5 shadow-sm">
+<span class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span>
+<span class="text-[10px] font-bold text-on-surface-variant">ONLINE</span>
+</div>
+</div>
+<div class="px-sm text-center">
+<h5 class="font-headline-md text-[20px] text-on-surface">Elena Rousseau</h5>
+<p class="text-primary font-label-sm uppercase tracking-wider mb-sm">French Specialist</p>
+<p class="text-xs text-on-surface-variant line-clamp-2">"Language is the roadmap of a culture. Join me to explore Paris through its words."</p>
+</div>
+</div>
+<!-- Teacher 2 -->
+<div class="glass-card rounded-[24px] p-sm pb-md hover:translate-y-[-8px] transition-all duration-300">
+<div class="aspect-[4/5] rounded-[20px] overflow-hidden mb-md">
+<img alt="Spanish language teacher" class="w-full h-full object-cover" data-alt="Modern professional portrait of a male Spanish teacher in a sunlit outdoor urban setting. He is wearing a crisp white linen shirt and has an approachable, enthusiastic smile. The lighting is bright and airy, typical of a Mediterranean morning, reflecting the vibrant and social nature of Spanish culture." src="assets/images/spanish-language-teacher.webp" width="512" height="512" loading="lazy"/>
+</div>
+<div class="px-sm text-center">
+<h5 class="font-headline-md text-[20px] text-on-surface">Mateo Silva</h5>
+<p class="text-primary font-label-sm uppercase tracking-wider mb-sm">Spanish Specialist</p>
+<p class="text-xs text-on-surface-variant line-clamp-2">"Master Spanish through conversation and street slang. Fluency starts with fun."</p>
+</div>
+</div>
+<!-- Teacher 3 -->
+<div class="glass-card rounded-[24px] p-sm pb-md hover:translate-y-[-8px] transition-all duration-300">
+<div class="aspect-[4/5] rounded-[20px] overflow-hidden mb-md">
+<img alt="English business language coach" class="w-full h-full object-cover" data-alt="Professional corporate headshot of a male English business language coach. He is dressed in a smart navy blue blazer and looks confident and helpful. The setting is a modern glass-walled office with a clean and high-tech feel, using a palette of Royal Blue and neutral greys." src="assets/images/english-business-language-coach.webp" width="512" height="512" loading="lazy"/>
+</div>
+<div class="px-sm text-center">
+<h5 class="font-headline-md text-[20px] text-on-surface">James Wilson</h5>
+<p class="text-primary font-label-sm uppercase tracking-wider mb-sm">Business English</p>
+<p class="text-xs text-on-surface-variant line-clamp-2">"Navigate the corporate world with precision and confidence in every meeting."</p>
+</div>
+</div>
+<!-- Teacher 4 -->
+<div class="glass-card rounded-[24px] p-sm pb-md hover:translate-y-[-8px] transition-all duration-300">
+<div class="aspect-[4/5] rounded-[20px] overflow-hidden mb-md">
+<img alt="Mandarin Chinese teacher" class="w-full h-full object-cover" data-alt="Elegant professional portrait of a female Mandarin Chinese teacher in a workspace with traditional subtle Chinese artistic elements in the background. The mood is calm and focused, with soft, balanced lighting that highlights the teacher's friendly and encouraging presence. The color scheme is a sophisticated blend of white, gold, and soft blue." src="assets/images/mandarin-chinese-teacher.webp" width="512" height="512" loading="lazy"/>
+</div>
+<div class="px-sm text-center">
+<h5 class="font-headline-md text-[20px] text-on-surface">Mei Ling</h5>
+<p class="text-primary font-label-sm uppercase tracking-wider mb-sm">Mandarin Specialist</p>
+<p class="text-xs text-on-surface-variant line-clamp-2">"Breaking down the tonal wall. Discover the beauty of Mandarin characters with me."</p>
+</div>
+</div>
+</div>
+</section>
+</section>
+
+<!-- ═══════════════════ COURSES ═══════════════════ -->
+<section id="courses" class="relative z-10 section-divider" style="background: radial-gradient(circle at 0% 0%, rgba(255,108,210,0.06) 0%, transparent 50%), radial-gradient(circle at 100% 100%, rgba(86,65,255,0.08) 0%, transparent 50%);">
+  <div class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop pt-xl pb-sm">
+    <div class="inline-flex items-center gap-2 px-4 py-2 glass-surface rounded-full mb-md">
+      <span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+      <span class="text-label-md font-label-md text-on-surface-variant">OUR COURSES</span>
+    </div>
+  </div>
+<div class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop pb-xl">
+<!-- Header Section -->
+<header class="mb-12">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-xl md:text-headline-xl mb-4 tracking-tight">Explore Our <span class="text-primary">Courses</span></h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">Master any language with our expert-led, immersive learning experiences designed for the modern world.</p>
+</div>
+<div class="flex gap-3">
+<div class="glass-card px-4 py-2 rounded-xl flex items-center gap-2 cursor-pointer hover:bg-white/80">
+<span class="text-label-md font-label-md">Sort by: Newest</span>
+<span class="material-symbols-outlined text-sm">keyboard_arrow_down</span>
+</div>
+</div>
+</div>
+</header>
+<div class="grid grid-cols-1 lg:grid-cols-4 gap-gutter items-start">
+<!-- Filters Sidebar -->
+<aside class="lg:col-span-1 space-y-gutter lg:sticky lg:top-28">
+<div class="glass-card p-6 rounded-[24px]">
+<div class="flex items-center justify-between mb-6">
+<h3 class="font-headline-md text-headline-md">Filters</h3>
+<button class="text-primary font-label-md text-label-md hover:underline">Clear all</button>
+</div>
+<!-- Language Filter -->
+<div class="mb-8">
+<h4 class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider mb-4">Language</h4>
+<div class="space-y-3">
+<label class="flex items-center gap-3 cursor-pointer group">
+<div class="w-5 h-5 rounded border-2 border-outline-variant group-hover:border-primary flex items-center justify-center transition-all">
+<div class="w-2.5 h-2.5 bg-primary rounded-sm opacity-0 group-has-[:checked]:opacity-100"></div>
+<input checked="" class="hidden" type="checkbox"/>
+</div>
+<span class="text-body-md">English</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<div class="w-5 h-5 rounded border-2 border-outline-variant group-hover:border-primary flex items-center justify-center transition-all">
+<div class="w-2.5 h-2.5 bg-primary rounded-sm opacity-0 group-has-[:checked]:opacity-100"></div>
+<input class="hidden" type="checkbox"/>
+</div>
+<span class="text-body-md">Spanish</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<div class="w-5 h-5 rounded border-2 border-outline-variant group-hover:border-primary flex items-center justify-center transition-all">
+<div class="w-2.5 h-2.5 bg-primary rounded-sm opacity-0 group-has-[:checked]:opacity-100"></div>
+<input class="hidden" type="checkbox"/>
+</div>
+<span class="text-body-md">German</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<div class="w-5 h-5 rounded border-2 border-outline-variant group-hover:border-primary flex items-center justify-center transition-all">
+<div class="w-2.5 h-2.5 bg-primary rounded-sm opacity-0 group-has-[:checked]:opacity-100"></div>
+<input class="hidden" type="checkbox"/>
+</div>
+<span class="text-body-md">Japanese</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group">
+<div class="w-5 h-5 rounded border-2 border-outline-variant group-hover:border-primary flex items-center justify-center transition-all">
+<div class="w-2.5 h-2.5 bg-primary rounded-sm opacity-0 group-has-[:checked]:opacity-100"></div>
+<input class="hidden" type="checkbox"/>
+</div>
+<span class="text-body-md">Arabic</span>
+</label>
+</div>
+</div>
+<!-- Level Filter -->
+<div class="mb-8">
+<h4 class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider mb-4">Level</h4>
+<div class="flex flex-wrap gap-2">
+<button class="px-4 py-2 rounded-full border border-primary bg-primary/10 text-primary text-label-md font-label-md">All Levels</button>
+<button class="px-4 py-2 rounded-full border border-outline-variant hover:border-primary hover:text-primary transition-all text-label-md font-label-md">Beginner</button>
+<button class="px-4 py-2 rounded-full border border-outline-variant hover:border-primary hover:text-primary transition-all text-label-md font-label-md">Intermediate</button>
+<button class="px-4 py-2 rounded-full border border-outline-variant hover:border-primary hover:text-primary transition-all text-label-md font-label-md">Advanced</button>
+</div>
+</div>
+<!-- Duration Filter -->
+<div class="mb-4">
+<h4 class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider mb-4">Duration</h4>
+<input class="w-full h-1.5 bg-outline-variant rounded-lg appearance-none cursor-pointer accent-primary" max="24" min="1" type="range" value="12"/>
+<div class="flex justify-between mt-2 text-label-sm text-outline">
+<span>1 Month</span>
+<span>24 Months</span>
+</div>
+</div>
+</div>
+<div class="glass-card p-6 rounded-[24px] bg-primary text-white relative overflow-hidden">
+<div class="relative z-10">
+<h4 class="font-headline-md text-headline-md mb-2">Upgrade to Pro</h4>
+<p class="text-sm opacity-80 mb-4">Unlock unlimited access to all premium language modules and live tutoring sessions.</p>
+<button class="w-full bg-white text-primary py-3 rounded-xl font-bold hover:bg-surface transition-colors">Go Premium</button>
+</div>
+<div class="absolute -right-8 -bottom-8 w-32 h-32 bg-secondary rounded-full blur-3xl opacity-30"></div>
+</div>
+</aside>
+<!-- Course Grid -->
+<div class="lg:col-span-3 @container">
+<div class="grid grid-cols-1 @lg:grid-cols-2 gap-gutter">
+<!-- Course Card 1 -->
+<div class="glass-card rounded-[24px] overflow-hidden group">
+<div class="h-48 overflow-hidden relative">
+<img alt="English course" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A professional language learning scene showing a diverse group of adults engaged in a vibrant conversation at a modern cafe. The lighting is soft and natural, emphasizing a premium light-mode aesthetic with pastel accents of blue and pink. The overall style is clean, modern, and educational, with high-end glassmorphic UI elements faintly visible in the background." src="assets/images/english-course.webp" width="512" height="512" loading="lazy"/>
+<div class="absolute top-4 left-4 bg-white/90 backdrop-blur-md px-3 py-1 rounded-full text-label-sm font-label-md text-primary">
+                                ENGLISH
+                            </div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-4">
+<span class="bg-[#e3dfff] text-[#3c17e8] px-3 py-1 rounded-lg text-label-sm font-label-md">Beginner</span>
+<div class="flex items-center text-secondary">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="ml-1 text-label-md font-bold">4.9</span>
+</div>
+</div>
+<h3 class="font-headline-md text-headline-md mb-2">English Fluency: From Zero to Hero</h3>
+<p class="text-on-surface-variant font-body-md text-body-md mb-6 line-clamp-2">Master everyday English communication with our most popular comprehensive module.</p>
+<div class="flex items-center gap-6 mb-6">
+<div class="flex items-center gap-2 text-outline">
+<span class="material-symbols-outlined text-[20px]">schedule</span>
+<span class="text-label-md">12 Weeks</span>
+</div>
+<div class="flex items-center gap-2 text-outline">
+<span class="material-symbols-outlined text-[20px]">group</span>
+<span class="text-label-md">1.2k Students</span>
+</div>
+</div>
+<div class="flex items-center justify-between pt-6 border-t border-outline-variant">
+<div class="flex flex-col">
+<span class="text-label-sm text-outline">Starting at</span>
+<span class="text-headline-md font-bold text-on-surface">$49.00</span>
+</div>
+<button class="bg-primary text-white p-3 rounded-xl hover:shadow-lg hover:shadow-primary/20 transition-all pay-course-btn" data-course="English Fluency: From Zero to Hero" data-price="$49.00">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Course Card 2 -->
+<div class="glass-card rounded-[24px] overflow-hidden group">
+<div class="h-48 overflow-hidden relative">
+<img alt="Spanish course" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A scenic and colorful street in Spain with cobblestones and flowering balconies under a bright blue Mediterranean sky. The style is crisp and modern, featuring vibrant colors that align with a high-end educational platform's aesthetic. Soft, bright sunlight creates a warm, welcoming mood, with professional photography techniques highlighting depth and architectural detail." src="assets/images/spanish-course.webp" width="512" height="512" loading="lazy"/>
+<div class="absolute top-4 left-4 bg-white/90 backdrop-blur-md px-3 py-1 rounded-full text-label-sm font-label-md text-primary">
+                                SPANISH
+                            </div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-4">
+<span class="bg-[#ffd8ec] text-[#a92088] px-3 py-1 rounded-lg text-label-sm font-label-md">Intermediate</span>
+<div class="flex items-center text-secondary">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="ml-1 text-label-md font-bold">4.8</span>
+</div>
+</div>
+<h3 class="font-headline-md text-headline-md mb-2">Intermediate Spanish for Travelers</h3>
+<p class="text-on-surface-variant font-body-md text-body-md mb-6 line-clamp-2">Navigate the Hispanic world with confidence. Focused on conversational skills and culture.</p>
+<div class="flex items-center gap-6 mb-6">
+<div class="flex items-center gap-2 text-outline">
+<span class="material-symbols-outlined text-[20px]">schedule</span>
+<span class="text-label-md">8 Weeks</span>
+</div>
+<div class="flex items-center gap-2 text-outline">
+<span class="material-symbols-outlined text-[20px]">group</span>
+<span class="text-label-md">850 Students</span>
+</div>
+</div>
+<div class="flex items-center justify-between pt-6 border-t border-outline-variant">
+<div class="flex flex-col">
+<span class="text-label-sm text-outline">Starting at</span>
+<span class="text-headline-md font-bold text-on-surface">$39.00</span>
+</div>
+<button class="bg-primary text-white p-3 rounded-xl hover:shadow-lg hover:shadow-primary/20 transition-all pay-course-btn" data-course="Intermediate Spanish for Travelers" data-price="$39.00">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Course Card 3 -->
+<div class="glass-card rounded-[24px] overflow-hidden group">
+<div class="h-48 overflow-hidden relative">
+<img alt="Japanese course" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A tranquil Japanese zen garden with neatly raked sand and minimalist stone arrangements, captured in high-definition digital photography. The scene is bathed in cool, soft morning light, featuring a palette of whites, grays, and natural wood. The aesthetic is serene and sophisticated, representing an intelligent and high-end approach to learning Japanese culture and language." src="assets/images/japanese-course.webp" width="512" height="512" loading="lazy"/>
+<div class="absolute top-4 left-4 bg-white/90 backdrop-blur-md px-3 py-1 rounded-full text-label-sm font-label-md text-primary">
+                                JAPANESE
+                            </div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-4">
+<span class="bg-[#d2e4ff] text-[#294f77] px-3 py-1 rounded-lg text-label-sm font-label-md">Advanced</span>
+<div class="flex items-center text-secondary">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="ml-1 text-label-md font-bold">4.9</span>
+</div>
+</div>
+<h3 class="font-headline-md text-headline-md mb-2">Mastering Kanji and Business Ethics</h3>
+<p class="text-on-surface-variant font-body-md text-body-md mb-6 line-clamp-2">Elevate your Japanese to a professional level with advanced grammar and kanji mastery.</p>
+<div class="flex items-center gap-6 mb-6">
+<div class="flex items-center gap-2 text-outline">
+<span class="material-symbols-outlined text-[20px]">schedule</span>
+<span class="text-label-md">24 Weeks</span>
+</div>
+<div class="flex items-center gap-2 text-outline">
+<span class="material-symbols-outlined text-[20px]">group</span>
+<span class="text-label-md">420 Students</span>
+</div>
+</div>
+<div class="flex items-center justify-between pt-6 border-t border-outline-variant">
+<div class="flex flex-col">
+<span class="text-label-sm text-outline">Starting at</span>
+<span class="text-headline-md font-bold text-on-surface">$75.00</span>
+</div>
+<button class="bg-primary text-white p-3 rounded-xl hover:shadow-lg hover:shadow-primary/20 transition-all pay-course-btn" data-course="Mastering Kanji and Business Ethics" data-price="$75.00">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Course Card 4 -->
+<div class="glass-card rounded-[24px] overflow-hidden group">
+<div class="h-48 overflow-hidden relative">
+<img alt="German course" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A modern architectural building in Berlin, showcasing clean lines and glass surfaces that reflect a bright, overcast sky. The image has a crisp, professional feel with a cool-toned color palette. It represents the structural and logical beauty of the German language through contemporary visual metaphors. High-quality lighting emphasizes the precision and modern edge of the scene." src="assets/images/german-course.webp" width="512" height="512" loading="lazy"/>
+<div class="absolute top-4 left-4 bg-white/90 backdrop-blur-md px-3 py-1 rounded-full text-label-sm font-label-md text-primary">
+                                GERMAN
+                            </div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-4">
+<span class="bg-[#e3dfff] text-[#3c17e8] px-3 py-1 rounded-lg text-label-sm font-label-md">Intermediate</span>
+<div class="flex items-center text-secondary">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="ml-1 text-label-md font-bold">4.7</span>
+</div>
+</div>
+<h3 class="font-headline-md text-headline-md mb-2">German for Engineers</h3>
+<p class="text-on-surface-variant font-body-md text-body-md mb-6 line-clamp-2">Technical vocabulary and communication patterns for professional collaboration in Germany.</p>
+<div class="flex items-center gap-6 mb-6">
+<div class="flex items-center gap-2 text-outline">
+<span class="material-symbols-outlined text-[20px]">schedule</span>
+<span class="text-label-md">16 Weeks</span>
+</div>
+<div class="flex items-center gap-2 text-outline">
+<span class="material-symbols-outlined text-[20px]">group</span>
+<span class="text-label-md">680 Students</span>
+</div>
+</div>
+<div class="flex items-center justify-between pt-6 border-t border-outline-variant">
+<div class="flex flex-col">
+<span class="text-label-sm text-outline">Starting at</span>
+<span class="text-headline-md font-bold text-on-surface">$55.00</span>
+</div>
+<button class="bg-primary text-white p-3 rounded-xl hover:shadow-lg hover:shadow-primary/20 transition-all pay-course-btn" data-course="German for Engineers" data-price="$55.00">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Pagination -->
+<div class="mt-12 flex justify-center gap-2">
+<button class="w-11 h-11 flex items-center justify-center rounded-xl glass-card hover:bg-primary hover:text-white transition-all text-primary font-bold">1</button>
+<button class="w-11 h-11 flex items-center justify-center rounded-xl glass-card hover:bg-primary hover:text-white transition-all">2</button>
+<button class="w-11 h-11 flex items-center justify-center rounded-xl glass-card hover:bg-primary hover:text-white transition-all">3</button>
+<button class="w-11 h-11 flex items-center justify-center rounded-xl glass-card hover:bg-primary hover:text-white transition-all" aria-label="Next page">
+<span class="material-symbols-outlined" aria-hidden="true">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ═══════════════════ CONTACT ═══════════════════ -->
+<section id="contact" class="relative z-10 section-divider" style="background: radial-gradient(circle at 10% 20%, rgba(255,108,210,0.12) 0%, transparent 40%), radial-gradient(circle at 90% 80%, rgba(86,65,255,0.12) 0%, transparent 40%);">
+  <div class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop pt-xl pb-sm">
+    <div class="inline-flex items-center gap-2 px-4 py-2 glass-surface rounded-full mb-md">
+      <span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+      <span class="text-label-md font-label-md text-on-surface-variant">GET STARTED</span>
+    </div>
+  </div>
+<div class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop pb-xl">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-xl items-start">
+<!-- Left Side: Contact Info & Map -->
+<section class="space-y-lg">
+<div class="space-y-sm">
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-xl md:text-headline-xl text-on-surface">Get in Touch</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-md">
+                        Have questions about our language programs? We're here to help you start your journey to fluency.
+                    </p>
+</div>
+<div class="space-y-md">
+<!-- Contact Cards -->
+<div class="flex items-start gap-md group">
+<div class="p-3 bg-primary/10 rounded-xl text-primary group-hover:bg-primary group-hover:text-white transition-all duration-300">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Our Location</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">123 Linguistics Way, Polyglot Plaza<br/>Oxford, OX1 2JD, United Kingdom</p>
+</div>
+</div>
+<div class="flex items-start gap-md group">
+<div class="p-3 bg-primary/10 rounded-xl text-primary group-hover:bg-primary group-hover:text-white transition-all duration-300">
+<span class="material-symbols-outlined">call</span>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Phone Support</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">+44 (0) 20 7946 0123</p>
+<p class="font-label-sm text-label-sm text-outline">Mon-Fri, 9am - 6pm GMT</p>
+</div>
+</div>
+<div class="flex items-start gap-md group">
+<div class="p-3 bg-primary/10 rounded-xl text-primary group-hover:bg-primary group-hover:text-white transition-all duration-300">
+<span class="material-symbols-outlined">mail</span>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Email Us</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">hello@linguistiq.edu</p>
+<p class="font-body-md text-body-md text-on-surface-variant">admissions@linguistiq.edu</p>
+</div>
+</div>
+</div>
+<!-- Mini Map -->
+<div class="relative w-full h-[300px] rounded-xl overflow-hidden shadow-sm border border-outline-variant">
+<img alt="Map of Oxford, UK campus location" class="w-full h-full object-cover grayscale opacity-80 hover:grayscale-0 transition-all duration-700" data-alt="A stylized, clean map view of a historic university city center with minimalist markers indicating educational institutions. The map has a soft color palette of light grays and blues, fitting a modern academic UI aesthetic with high clarity and professional cartography style." data-location="Oxford, UK" src="assets/images/map-of-oxford-uk-campus-location.webp" width="512" height="512" loading="lazy"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background/40 to-transparent"></div>
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">
+<div class="relative">
+<div class="absolute -inset-4 bg-primary/30 rounded-full animate-ping"></div>
+<div class="relative bg-primary text-white p-2 rounded-full shadow-lg">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">school</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Right Side: Registration Form -->
+<section class="lg:sticky lg:top-32">
+<div class="glass-panel p-6 sm:p-8 md:p-lg rounded-xl shadow-[0_40px_10px_-15px_rgba(86,65,255,0.1)] relative overflow-hidden">
+<!-- Subtle Glow Decoration -->
+<div class="absolute -top-24 -right-24 w-64 h-64 bg-secondary/10 rounded-full blur-3xl"></div>
+<div class="relative z-10 space-y-md">
+<div class="space-y-xs">
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Apply Now</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Secure your spot for the upcoming semester.</p>
+</div>
+<form class="space-y-md">
+<div class="space-y-xs">
+<label class="font-label-md text-label-md text-on-surface-variant" for="name">Full Name</label>
+<input class="w-full glass-input px-4 py-3 rounded-xl font-body-md text-body-md" id="name" placeholder="John Doe" type="text"/>
+</div>
+<div class="space-y-xs">
+<label class="font-label-md text-label-md text-on-surface-variant" for="email">Email Address</label>
+<input class="w-full glass-input px-4 py-3 rounded-xl font-body-md text-body-md" id="email" placeholder="john@example.com" type="email"/>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-md">
+<div class="space-y-xs">
+<label class="font-label-md text-label-md text-on-surface-variant" for="language">Desired Language</label>
+<select class="w-full glass-input px-4 py-3 rounded-xl font-body-md text-body-md appearance-none" id="language">
+<option>English</option>
+<option>Spanish</option>
+<option>French</option>
+<option>German</option>
+<option>Japanese</option>
+</select>
+</div>
+<div class="space-y-xs">
+<label class="font-label-md text-label-md text-on-surface-variant" for="level">Level</label>
+<select class="w-full glass-input px-4 py-3 rounded-xl font-body-md text-body-md appearance-none" id="level">
+<option>Beginner (A1)</option>
+<option>Elementary (A2)</option>
+<option>Intermediate (B1)</option>
+<option>Advanced (C1)</option>
+</select>
+</div>
+</div>
+<div class="pt-sm">
+<button class="w-full bg-secondary-container text-on-secondary-container py-4 rounded-xl font-headline-md text-headline-md font-bold shadow-lg hover:shadow-secondary/20 hover:-translate-y-1 transition-all duration-300" type="submit">
+                                    Start Learning
+                                </button>
+<p class="text-center mt-md font-label-sm text-label-sm text-outline">
+                                    By applying, you agree to our <a class="text-primary hover:underline" href="#">Terms of Service</a>.
+                                </p>
+</div>
+</form>
+</div>
+</div>
+<!-- Floating Decorative Elements -->
+<div class="hidden lg:block absolute -z-10 -bottom-12 -left-12 opacity-50">
+<div class="w-32 h-32 rounded-full border-4 border-primary/20 animate-pulse"></div>
+</div>
+</section>
+</div>
+</div>
+</main>
+
+<!-- ═══════════════════ FOOTER ═══════════════════ -->
+<footer class="bg-surface-container-highest border-t border-outline-variant mt-xl">
+  <div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-mobile md:px-margin-desktop py-lg max-w-7xl mx-auto">
+    <div class="space-y-4">
+      <div class="text-headline-sm font-bold text-on-surface">LinguistIQ</div>
+      <p class="font-body-md text-body-md text-on-surface-variant">Redefining language education through intelligence and immersion.</p>
+      <div class="flex gap-sm">
+        <button class="w-11 h-11 rounded-full border border-outline-variant flex items-center justify-center hover:bg-primary/5 transition-colors" aria-label="Chat with us">
+          <span class="material-symbols-outlined text-on-surface-variant text-[20px]" aria-hidden="true">chat</span>
+        </button>
+        <button class="w-11 h-11 rounded-full border border-outline-variant flex items-center justify-center hover:bg-primary/5 transition-colors" aria-label="Email us">
+          <span class="material-symbols-outlined text-on-surface-variant text-[20px]" aria-hidden="true">mail</span>
+        </button>
+        <button class="w-11 h-11 rounded-full border border-outline-variant flex items-center justify-center hover:bg-primary/5 transition-colors" aria-label="Share">
+          <span class="material-symbols-outlined text-on-surface-variant text-[20px]" aria-hidden="true">share</span>
+        </button>
+      </div>
+    </div>
+    <div class="space-y-4">
+      <h4 class="font-label-md text-label-md text-primary uppercase tracking-widest">Platform</h4>
+      <ul class="space-y-2">
+        <li><a href="#home"    class="text-on-surface-variant hover:text-primary transition-colors font-body-md">Home</a></li>
+        <li><a href="#courses" class="text-on-surface-variant hover:text-primary transition-colors font-body-md">Courses</a></li>
+        <li><a href="#contact" class="text-on-surface-variant hover:text-primary transition-colors font-body-md">Pricing</a></li>
+      </ul>
+    </div>
+    <div class="space-y-4">
+      <h4 class="font-label-md text-label-md text-primary uppercase tracking-widest">Company</h4>
+      <ul class="space-y-2">
+        <li><a href="#about"   class="text-on-surface-variant hover:text-primary transition-colors font-body-md">About Us</a></li>
+        <li><a href="#contact" class="text-on-surface-variant hover:text-primary transition-colors font-body-md">Careers</a></li>
+        <li><a href="#about"   class="text-on-surface-variant hover:text-primary transition-colors font-body-md">Blog</a></li>
+      </ul>
+    </div>
+    <div class="space-y-4">
+      <h4 class="font-label-md text-label-md text-primary uppercase tracking-widest">Newsletter</h4>
+      <p class="font-body-md text-body-md text-on-surface-variant">Get language tips and school updates.</p>
+      <div class="flex gap-xs">
+        <input class="bg-surface rounded-xl border border-outline-variant px-md py-2 w-full focus:ring-2 focus:ring-primary focus:border-transparent" placeholder="Email address" type="email"/>
+        <button class="bg-primary text-on-primary px-4 py-2 rounded-xl" aria-label="Subscribe to newsletter"><span class="material-symbols-outlined" aria-hidden="true">send</span></button>
+      </div>
+    </div>
+  </div>
+  <div class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop py-md border-t border-outline-variant/30 flex flex-col md:flex-row justify-between items-center gap-4">
+    <p class="font-label-md text-label-md text-on-surface-variant">© 2024 LinguistIQ Language School. All rights reserved.</p>
+    <div class="flex gap-md">
+      <a href="#" class="font-label-md text-label-md text-on-surface-variant hover:text-primary">Privacy Policy</a>
+      <a href="#" class="font-label-md text-label-md text-on-surface-variant hover:text-primary">Terms of Service</a>
+      <a href="#" class="font-label-md text-label-md text-on-surface-variant hover:text-primary">FAQ</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ═══════════════════ PAYMENT MODAL ═══════════════════ -->
+<div id="payModal" class="fixed inset-0 z-[400] flex items-center justify-center p-4" style="display:none;">
+  <!-- Backdrop -->
+  <div id="payBackdrop" class="absolute inset-0 backdrop-blur-sm cursor-pointer" style="background:rgba(8,4,20,0.42);"></div>
+
+  <!-- Panel -->
+  <div id="payPanelEl" class="relative z-10 w-full max-w-md rounded-[28px] overflow-hidden" style="background:rgba(252,249,248,0.97);border:1px solid rgba(196,192,255,0.45);backdrop-filter:blur(40px);box-shadow:0 32px 80px -16px rgba(60,23,232,0.3),0 0 0 1px rgba(255,255,255,0.6) inset;">
+
+    <!-- Gradient top stripe -->
+    <div class="h-1.5" style="background:linear-gradient(90deg,#3c17e8,#a92088);"></div>
+
+    <!-- Decorative ambient blobs -->
+    <div class="absolute -top-20 -right-20 w-52 h-52 rounded-full pointer-events-none" style="background:radial-gradient(circle,rgba(169,32,136,0.1) 0%,transparent 70%);"></div>
+    <div class="absolute -bottom-16 -left-16 w-44 h-44 rounded-full pointer-events-none" style="background:radial-gradient(circle,rgba(60,23,232,0.09) 0%,transparent 70%);"></div>
+
+    <!-- Header -->
+    <div class="relative px-8 pt-7">
+      <div class="flex items-center justify-between mb-5">
+        <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full" style="background:rgba(60,23,232,0.08);border:1px solid rgba(60,23,232,0.14);">
+          <span class="material-symbols-outlined text-primary text-[15px]" style="font-variation-settings:'FILL' 1;">school</span>
+          <span class="font-label-md text-label-md text-primary text-[13px]" id="payCourseLabel">English Course</span>
+        </div>
+        <button id="payCloseBtn" aria-label="Close enrollment form" class="w-10 h-10 rounded-full flex items-center justify-center transition-colors hover:bg-surface-container" style="background:rgba(0,0,0,0.05);">
+          <span class="material-symbols-outlined text-[18px] text-on-surface-variant" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <h2 class="font-headline-lg text-headline-lg text-on-surface">Complete Enrollment</h2>
+      <p class="font-body-md text-body-md text-on-surface-variant mt-1 mb-5">Secure your spot. Cancel anytime within 30 days.</p>
+
+      <!-- Price summary card -->
+      <div class="flex items-center justify-between px-5 py-4 rounded-2xl mb-6" style="background:rgba(60,23,232,0.05);border:1px solid rgba(60,23,232,0.11);">
+        <div>
+          <p class="font-label-sm text-label-sm text-outline">Course</p>
+          <p class="font-headline-md text-on-surface mt-0.5 text-[16px]" id="payCourseDisplay">English Course</p>
+        </div>
+        <div class="text-right">
+          <p class="font-label-sm text-label-sm text-outline">Due today</p>
+          <p class="font-bold text-on-surface mt-0.5 text-[22px]" id="payPriceDisplay">$49.00</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Form -->
+    <form id="payForm" class="relative px-8 pb-8 space-y-4" novalidate>
+
+      <!-- Error banner -->
+      <div id="payError" class="flex items-start gap-3 px-4 py-3 rounded-xl" style="background:rgba(186,26,26,0.07);border:1px solid rgba(186,26,26,0.18);">
+        <span class="material-symbols-outlined text-[20px] mt-0.5 flex-shrink-0" style="color:#ba1a1a;">error</span>
+        <span id="payErrorText" class="text-[13px] leading-relaxed" style="color:#93000a;">Please fill in all required fields.</span>
+      </div>
+
+      <!-- Full Name -->
+      <div class="space-y-1.5">
+        <label class="font-label-md text-label-md text-on-surface-variant text-[13px]" for="payName">Full Name</label>
+        <input id="payName" type="text" placeholder="Jane Smith" autocomplete="name"
+          class="w-full glass-input px-4 py-3 rounded-xl font-body-md text-body-md"/>
+      </div>
+
+      <!-- Email -->
+      <div class="space-y-1.5">
+        <label class="font-label-md text-label-md text-on-surface-variant text-[13px]" for="payEmail">Email Address</label>
+        <input id="payEmail" type="email" placeholder="jane@example.com" autocomplete="email"
+          class="w-full glass-input px-4 py-3 rounded-xl font-body-md text-body-md"/>
+      </div>
+
+      <!-- Card number -->
+      <div class="space-y-1.5">
+        <label class="font-label-md text-label-md text-on-surface-variant text-[13px]" for="payCard">Card Number</label>
+        <div class="relative">
+          <input id="payCard" type="text" placeholder="1234 5678 9012 3456" maxlength="19" autocomplete="cc-number"
+            class="w-full glass-input px-4 py-3 pr-12 rounded-xl font-body-md text-body-md"/>
+          <span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 text-outline text-[20px]">credit_card</span>
+        </div>
+      </div>
+
+      <!-- Expiry + CVC -->
+      <div class="grid grid-cols-2 gap-4">
+        <div class="space-y-1.5">
+          <label class="font-label-md text-label-md text-on-surface-variant text-[13px]" for="payExpiry">Expiry</label>
+          <input id="payExpiry" type="text" placeholder="MM / YY" maxlength="7" autocomplete="cc-exp"
+            class="w-full glass-input px-4 py-3 rounded-xl font-body-md text-body-md"/>
+        </div>
+        <div class="space-y-1.5">
+          <label class="font-label-md text-label-md text-on-surface-variant text-[13px]" for="payCvc">CVC</label>
+          <input id="payCvc" type="text" placeholder="123" maxlength="4" autocomplete="cc-csc"
+            class="w-full glass-input px-4 py-3 rounded-xl font-body-md text-body-md"/>
+        </div>
+      </div>
+
+      <!-- Submit -->
+      <button type="submit" class="w-full py-4 rounded-xl font-headline-md text-headline-md text-white flex items-center justify-center gap-2 transition-all hover:shadow-xl hover:opacity-95 mt-2"
+        style="background:linear-gradient(135deg,#3c17e8 0%,#a92088 100%);">
+        <span class="material-symbols-outlined text-[20px]" style="font-variation-settings:'FILL' 1;">lock</span>
+        Enroll Now · <span id="payBtnPrice">$49.00</span>
+      </button>
+
+      <!-- Trust badges -->
+      <div class="flex items-center justify-center gap-4 pt-1">
+        <div class="flex items-center gap-1.5 text-[12px] text-outline">
+          <span class="material-symbols-outlined text-[14px]">verified_user</span>
+          Secure payment
+        </div>
+        <div class="w-px h-4 bg-outline-variant"></div>
+        <div class="flex items-center gap-1.5 text-[12px] text-outline">
+          <span class="material-symbols-outlined text-[14px]">replay</span>
+          30-day guarantee
+        </div>
+      </div>
+    </form>
+
+    <!-- Success overlay -->
+    <div id="paySuccess" class="absolute inset-0 flex flex-col items-center justify-center p-10 text-center rounded-[28px]" style="background:rgba(252,249,248,0.99);">
+      <div class="w-[72px] h-[72px] rounded-full flex items-center justify-center mb-5" style="background:rgba(34,197,94,0.1);border:1px solid rgba(34,197,94,0.22);">
+        <span class="material-symbols-outlined text-[42px]" style="font-variation-settings:'FILL' 1;color:#16a34a;">check_circle</span>
+      </div>
+      <h3 class="font-headline-lg text-headline-lg text-on-surface mb-2">Enrollment Confirmed!</h3>
+      <p class="font-body-md text-body-md text-on-surface-variant">You're now enrolled in</p>
+      <p class="font-headline-md text-on-surface mt-1 mb-4" id="paySuccessCourse">English Course</p>
+      <p class="font-body-md text-body-md text-on-surface-variant mb-8">Check your email for access details and your first session schedule.</p>
+      <button id="paySuccessCloseBtn" class="bg-primary text-on-primary px-10 py-3 rounded-xl font-label-md hover:shadow-lg hover:shadow-primary/25 transition-all">
+        Done
+      </button>
+    </div>
+
+  </div>
+</div>
+
+<!-- ═══════════════════ WATCH DEMO MODAL ═══════════════════ -->
+<div id="demoModal" class="fixed inset-0 z-[300] flex items-center justify-center p-6" style="display:none;">
+  <!-- Backdrop -->
+  <div id="demoBackdrop" class="absolute inset-0 backdrop-blur-xl cursor-pointer" style="background:rgba(0,0,0,0.72);"></div>
+
+  <!-- Panel -->
+  <div id="demoPanelEl" class="relative z-10 w-full rounded-[28px] overflow-hidden" style="max-width:1100px;background:rgba(8,4,20,0.97);border:1px solid rgba(196,192,255,0.13);box-shadow:0 56px 110px -28px rgba(60,23,232,0.58),0 0 0 1px rgba(196,192,255,0.07),inset 0 1px 0 rgba(255,255,255,0.05);">
+
+    <!-- Close button -->
+    <button id="demoCloseBtn" aria-label="Close video" class="absolute top-5 right-5 z-30 w-11 h-11 rounded-full flex items-center justify-center transition-colors"
+      style="background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.12);">
+      <span class="material-symbols-outlined text-[22px]" style="color:rgba(255,255,255,0.65);" aria-hidden="true">close</span>
+    </button>
+
+    <!-- ── VIDEO AREA ──────────────────────────────────── -->
+    <div class="relative overflow-hidden" style="aspect-ratio:16/9;background:linear-gradient(140deg,#060215 0%,#0d0530 35%,#180948 65%,#060215 100%);">
+
+      <!-- Ambient blobs -->
+      <div class="dm-blob-a absolute pointer-events-none" style="width:600px;height:600px;top:-180px;right:-140px;border-radius:50%;background:radial-gradient(circle,rgba(86,65,255,0.26) 0%,transparent 68%);"></div>
+      <div class="dm-blob-b absolute pointer-events-none" style="width:480px;height:480px;bottom:-140px;left:-100px;border-radius:50%;background:radial-gradient(circle,rgba(169,32,136,0.2) 0%,transparent 68%);"></div>
+
+      <!-- Platform mockup window -->
+      <div class="absolute inset-0 flex items-center justify-center" style="z-index:2;">
+        <div class="w-[85%] sm:w-[62%] max-w-[560px] rounded-2xl overflow-hidden"
+          style="background:rgba(255,255,255,0.05);backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,0.09);box-shadow:0 28px 56px -14px rgba(0,0,0,0.65);">
+          <!-- Browser chrome -->
+          <div class="flex items-center gap-2 px-4 py-2.5" style="background:rgba(0,0,0,0.3);border-bottom:1px solid rgba(255,255,255,0.05);">
+            <div class="w-2.5 h-2.5 rounded-full flex-shrink-0" style="background:#ff5f57;opacity:.7;"></div>
+            <div class="w-2.5 h-2.5 rounded-full flex-shrink-0" style="background:#ffbd2e;opacity:.7;"></div>
+            <div class="w-2.5 h-2.5 rounded-full flex-shrink-0" style="background:#28c840;opacity:.7;"></div>
+            <div class="flex-1 min-w-0 truncate ml-3 text-[10px] px-3 py-1 rounded" style="background:rgba(255,255,255,0.04);color:rgba(255,255,255,0.25);">app.linguistiq.ai/mentors/live-session</div>
+          </div>
+          <!-- Session body -->
+          <div class="p-5">
+            <!-- Mentor header -->
+            <div class="flex items-center gap-3 mb-4">
+              <div class="relative flex-shrink-0">
+                <div class="w-10 h-10 rounded-full flex items-center justify-center" style="background:linear-gradient(135deg,#3c17e8,#a92088);">
+                  <span class="material-symbols-outlined text-white text-[18px]" style="font-variation-settings:'FILL' 1;">person</span>
+                </div>
+                <span class="absolute -bottom-0.5 -right-0.5 w-3 h-3 rounded-full" style="background:#28c840;border:2px solid #060215;"></span>
+              </div>
+              <div>
+                <p class="text-[13px] font-semibold leading-tight" style="color:rgba(255,255,255,0.92);">Sophie Laurent</p>
+                <p class="text-[10px]" style="color:rgba(255,255,255,0.38);">Certified French Mentor · Native Speaker</p>
+              </div>
+              <div class="ml-auto flex items-center gap-1.5 px-2.5 py-1 rounded-full" style="background:rgba(220,38,38,0.18);border:1px solid rgba(220,38,38,0.32);">
+                <span class="w-1.5 h-1.5 rounded-full animate-pulse" style="background:#f87171;"></span>
+                <span class="text-[10px] font-semibold" style="color:#f87171;">LIVE</span>
+              </div>
+            </div>
+            <!-- Session steps -->
+            <div class="space-y-1.5">
+              <!-- Step 1 — done -->
+              <div class="flex items-center gap-3 px-3 py-2 rounded-xl" style="background:rgba(255,255,255,0.03);">
+                <div class="w-5 h-5 rounded-full flex items-center justify-center flex-shrink-0" style="background:rgba(40,200,64,0.18);border:1px solid rgba(40,200,64,0.38);">
+                  <span class="material-symbols-outlined text-[12px]" style="color:#4ade80;font-variation-settings:'FILL' 1;">check</span>
+                </div>
+                <span class="text-[12px] line-through" style="color:rgba(255,255,255,0.28);">Welcome & Goal Setting</span>
+                <span class="ml-auto text-[10px]" style="color:rgba(255,255,255,0.18);">8 min</span>
+              </div>
+              <!-- Step 2 — done -->
+              <div class="flex items-center gap-3 px-3 py-2 rounded-xl" style="background:rgba(255,255,255,0.03);">
+                <div class="w-5 h-5 rounded-full flex items-center justify-center flex-shrink-0" style="background:rgba(40,200,64,0.18);border:1px solid rgba(40,200,64,0.38);">
+                  <span class="material-symbols-outlined text-[12px]" style="color:#4ade80;font-variation-settings:'FILL' 1;">check</span>
+                </div>
+                <span class="text-[12px] line-through" style="color:rgba(255,255,255,0.28);">Pronunciation Assessment</span>
+                <span class="ml-auto text-[10px]" style="color:rgba(255,255,255,0.18);">12 min</span>
+              </div>
+              <!-- Step 3 — active -->
+              <div class="flex items-center gap-3 px-3 py-2.5 rounded-xl" style="background:rgba(60,23,232,0.22);border:1px solid rgba(86,65,255,0.38);">
+                <div class="w-5 h-5 rounded-full flex items-center justify-center flex-shrink-0" style="background:rgba(60,23,232,0.45);border:1px solid rgba(86,65,255,0.65);">
+                  <span class="material-symbols-outlined text-[12px]" style="color:#c4c0ff;font-variation-settings:'FILL' 1;">play_arrow</span>
+                </div>
+                <span class="text-[12px] font-semibold" style="color:#c4c0ff;">Guided Speaking Practice</span>
+                <span class="ml-auto text-[10px] font-bold" style="color:rgba(196,192,255,0.75);">NOW</span>
+              </div>
+              <!-- Step 4 -->
+              <div class="flex items-center gap-3 px-3 py-2 rounded-xl" style="background:rgba(255,255,255,0.02);">
+                <div class="w-5 h-5 rounded-full flex-shrink-0" style="border:1.5px solid rgba(255,255,255,0.14);"></div>
+                <span class="text-[12px]" style="color:rgba(255,255,255,0.27);">Vocabulary in Context</span>
+                <span class="ml-auto text-[10px]" style="color:rgba(255,255,255,0.14);">15 min</span>
+              </div>
+              <!-- Step 5 -->
+              <div class="flex items-center gap-3 px-3 py-2 rounded-xl" style="background:rgba(255,255,255,0.02);">
+                <div class="w-5 h-5 rounded-full flex-shrink-0" style="border:1.5px solid rgba(255,255,255,0.14);"></div>
+                <span class="text-[12px]" style="color:rgba(255,255,255,0.27);">Mentor Feedback & Homework</span>
+                <span class="ml-auto text-[10px]" style="color:rgba(255,255,255,0.14);">10 min</span>
+              </div>
+            </div>
+            <!-- Session progress -->
+            <div class="flex items-center gap-2.5 mt-3.5 pt-3.5" style="border-top:1px solid rgba(255,255,255,0.06);">
+              <span class="text-[10px] uppercase tracking-wider flex-shrink-0" style="color:rgba(255,255,255,0.26);">Session</span>
+              <div class="flex-1 h-1.5 rounded-full" style="background:rgba(255,255,255,0.08);">
+                <div class="h-full rounded-full dm-score-bar" style="background:linear-gradient(90deg,#3c17e8,#a92088);"></div>
+              </div>
+              <span class="text-[11px] font-bold flex-shrink-0" style="color:#c4c0ff;">Step 3 of 5</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Floating feature pills -->
+      <div class="dm-float-a hidden sm:block absolute top-8 left-8 px-3.5 py-2 rounded-full text-[11px] font-semibold" style="z-index:3;background:rgba(60,23,232,0.28);border:1px solid rgba(196,192,255,0.22);color:#c4c0ff;backdrop-filter:blur(8px);">
+        ✦ Expert Human Mentors
+      </div>
+      <div class="dm-float-b hidden sm:block absolute right-8 px-3.5 py-2 rounded-full text-[11px] font-semibold" style="z-index:3;bottom:88px;background:rgba(169,32,136,0.28);border:1px solid rgba(255,174,223,0.22);color:#ffaedf;backdrop-filter:blur(8px);">
+        ✦ Structured Session Plan
+      </div>
+
+      <!-- Video controls overlay -->
+      <div class="absolute bottom-0 left-0 right-0 px-6 py-5" style="z-index:4;background:linear-gradient(to top,rgba(6,2,21,0.96) 0%,rgba(6,2,21,0.42) 65%,transparent 100%);">
+        <!-- Progress bar -->
+        <div id="demoProgressContainer" class="relative mb-3 group" style="cursor:pointer;padding:8px 0;">
+          <!-- Thumbnail preview -->
+          <div id="demoThumbPreview" class="absolute pointer-events-none" style="bottom:26px;opacity:0;transform:translateX(-50%);transition:opacity .15s ease;">
+            <div class="rounded-lg overflow-hidden shadow-2xl" style="width:96px;border:1.5px solid rgba(196,192,255,0.3);">
+              <div class="h-[54px] flex items-center justify-center" style="background:linear-gradient(135deg,#0d0530,#2d1060);">
+                <span class="material-symbols-outlined text-2xl" style="font-variation-settings:'FILL' 1;color:rgba(196,192,255,0.35);">school</span>
+              </div>
+            </div>
+            <div class="w-px h-2 mx-auto" style="background:rgba(196,192,255,0.35);"></div>
+          </div>
+          <!-- Track -->
+          <div class="dm-track w-full rounded-full" style="height:3px;background:rgba(255,255,255,0.12);transition:height .2s ease;">
+            <div id="demoProgressFill" class="h-full rounded-full relative" style="width:34%;background:linear-gradient(90deg,#5641ff,#a92088);transition:width .25s linear;">
+              <div class="dm-scrubber absolute right-0 top-1/2 -translate-y-1/2 rounded-full bg-white" style="width:0;height:0;box-shadow:0 0 8px rgba(86,65,255,0.9);transition:width .18s ease,height .18s ease;"></div>
+            </div>
+          </div>
+        </div>
+        <!-- Controls row -->
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-3">
+            <button id="demoPlayPauseBtn" aria-label="Play or pause video" class="w-9 h-9 flex items-center justify-center rounded-full transition-colors hover:bg-white/10">
+              <span class="material-symbols-outlined text-white text-[24px]" id="demoPlayIcon" aria-hidden="true">pause</span>
+            </button>
+            <span id="demoTimeDisplay" class="text-[13px] font-mono tabular-nums" style="color:rgba(255,255,255,0.5);">1:16 / 3:45</span>
+            <button class="w-8 h-8 flex items-center justify-center rounded-full hover:bg-white/10 transition-colors" aria-label="Mute or unmute">
+              <span class="material-symbols-outlined text-[22px]" style="color:rgba(255,255,255,0.55);" aria-hidden="true">volume_up</span>
+            </button>
+          </div>
+          <div>
+            <button class="w-8 h-8 flex items-center justify-center rounded-full hover:bg-white/10 transition-colors" aria-label="Full screen">
+              <span class="material-symbols-outlined text-[22px]" style="color:rgba(255,255,255,0.55);" aria-hidden="true">open_in_full</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div><!-- end video area -->
+
+    <!-- ── INFO SECTION ─────────────────────────────── -->
+    <div class="flex flex-col sm:flex-row items-start gap-5 sm:gap-6 px-4 sm:px-7 py-6" style="background:rgba(10,5,25,0.98);border-top:1px solid rgba(196,192,255,0.07);">
+      <div class="flex items-start gap-4 sm:gap-6 sm:flex-1 min-w-0 w-full">
+        <!-- Poster / icon -->
+        <div class="flex-shrink-0 w-16 h-20 sm:w-[78px] sm:h-[96px] rounded-2xl flex items-center justify-center"
+          style="background:linear-gradient(145deg,#0d0530,#2d1060);border:1px solid rgba(196,192,255,0.15);">
+          <span class="material-symbols-outlined text-3xl sm:text-[42px]" style="font-variation-settings:'FILL' 1;color:#c4c0ff;">school</span>
+        </div>
+        <!-- Title & description -->
+        <div class="flex-1 min-w-0 pt-0.5">
+          <div class="flex flex-wrap items-baseline gap-2.5 mb-2">
+            <h3 class="font-bold text-[16px] sm:text-[19px] tracking-wider uppercase" style="color:rgba(255,255,255,0.95);">Mentor Learning Journey</h3>
+            <span class="text-[14px]" style="color:rgba(255,255,255,0.28);">2024</span>
+          </div>
+          <p class="text-[13px] leading-relaxed" style="color:rgba(255,255,255,0.46);display:-webkit-box;-webkit-line-clamp:2;line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">
+            Every session follows a structured five-step procedure — from goal setting and assessment through guided practice, contextual vocabulary, to personalised mentor feedback — ensuring measurable progress with every lesson.
+          </p>
+        </div>
+      </div>
+      <!-- Tags & meta -->
+      <div class="flex-shrink-0 space-y-2.5 text-left sm:text-right w-full sm:w-auto sm:min-w-[225px]">
+        <div class="flex flex-wrap justify-start sm:justify-end gap-1.5 mb-3">
+          <span class="px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider"
+            style="background:rgba(60,23,232,0.28);color:#c4c0ff;border:1px solid rgba(86,65,255,0.38);">1-on-1 Mentors</span>
+          <span class="px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider"
+            style="background:rgba(169,32,136,0.28);color:#ffaedf;border:1px solid rgba(169,32,136,0.38);">Live Sessions</span>
+          <span class="px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider"
+            style="background:rgba(41,79,119,0.28);color:#a5c9f8;border:1px solid rgba(41,79,119,0.38);">Progress Tracking</span>
+        </div>
+        <p class="text-[11px]"><span class="text-[9px] uppercase tracking-widest" style="color:rgba(255,255,255,0.22);">MENTORS: </span><span style="color:rgba(255,255,255,0.5);">200+ Certified Professionals</span></p>
+        <p class="text-[11px]"><span class="text-[9px] uppercase tracking-widest" style="color:rgba(255,255,255,0.22);">FORMAT: </span><span style="color:rgba(255,255,255,0.5);">Weekly 1-on-1 · Group Sessions</span></p>
+      </div>
+    </div>
+
+  </div><!-- end panel -->
+</div><!-- end modal -->
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
